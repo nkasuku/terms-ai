@@ -44,7 +44,7 @@ Every review is grounded in these rules:
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-username/terms-ai.git
+git clone https://github.com/nkasuku/terms-ai.git
 cd terms-ai
 
 # Install dependencies
@@ -131,7 +131,7 @@ terms-ai/
 
 Deploy to Vercel with one click:
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/your-username/terms-ai)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/nkasuku/terms-ai)
 
 Or deploy anywhere that supports Node.js:
 
